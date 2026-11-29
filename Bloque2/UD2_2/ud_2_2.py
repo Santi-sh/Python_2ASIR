@@ -1,10 +1,3 @@
-#📝 Actividad guiada — operaciones.py
-
-#    Define una función sumar(a, b) que imprima la suma de dos números.
-#    Define una función saludo_personal(nombre, saludo="Hola") que muestre un saludo personalizado.
-#    Llama a ambas funciones con distintos parámetros desde el programa principal.
-
-#👉 Objetivo: practicar parámetros posicionales y valores por defecto.
 #💡 Reto a entregar — registro_usuario.py
 
 #    Crea una función registrar_usuario(nombre, edad, ciudad="Madrid").
