@@ -24,12 +24,12 @@ Actividades | Descripción
 ------------ | -------------
 [B2_1](Bloque2/UD2/ud_2_1.py) | Funciones: definición
 [B2_2](Bloque2/UD2_2/ud_2_2.py) | Funciones con parámetros
-[B2_3](Bloque2/UD2_3/ud_1_3.py) | Funciones con valores de retorno
+[B2_3](Bloque2/UD2_3/ud_2_3.py) | Funciones con valores de retorno
 [B2_4](Bloque2/UD2_4/ud_2_4.py) | Funciones y ámbito (scope de variables)
-[B2_5](Bloque2/UD2_5/ud_1_5.py) | Listas
-[B2_6](Bloque2/UD2_6/ud_1_6.py) | Tuplas
-[B2_7](Bloque2/UD2_7/ud_1_7.py) | Diccionarios
-[B2_8](Bloque2/UD2_8/) | Comprensiones de listas y métodos avanzados de colecciones
-[B2_9](Bloque2/UD2_6/ud_1_6.py) | Tuplas
-[B2_10](Bloque2/UD2_6/ud_1_6.py) | Iterar con enumerate()
-[B2_11](Bloque2/UD2_6/ud_1_6.py) | Iteradores e Iterables
+[B2_5](Bloque2/UD2_5/ud_2_5.py) | Listas
+[B2_6](Bloque2/UD2_6/ud_2_6.py) | Tuplas
+[B2_7](Bloque2/UD2_7/ud_2_7.py) | Diccionarios
+[B2_8](Bloque2/UD2_8/ud_2_8.py) | Comprensiones de listas y métodos avanzados de colecciones
+[B2_9](Bloque2/UD2_9/) | Tuplas
+[B2_10](Bloque2/UD2_10/) | Iterar con enumerate()
+[B2_11](Bloque2/UD2_11/ud_2_11.py) | Iteradores e Iterables
