@@ -22,7 +22,7 @@ Actividades | Descripción
 
 Actividades | Descripción
 ------------ | -------------
-[B2_1](Bloque2/UD2/ud_2_1.py) | Funciones: definición
+[B2_1](Bloque2/UD2_1/ud_2_1.py) | Funciones: definición
 [B2_2](Bloque2/UD2_2/ud_2_2.py) | Funciones con parámetros
 [B2_3](Bloque2/UD2_3/ud_2_3.py) | Funciones con valores de retorno
 [B2_4](Bloque2/UD2_4/ud_2_4.py) | Funciones y ámbito (scope de variables)
